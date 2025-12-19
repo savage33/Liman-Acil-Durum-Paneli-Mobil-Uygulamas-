@@ -1,0 +1,8 @@
+{
+  "name": "Liman Acil Müdahale Sistemi",
+  "description": "Liman personeli için tek tuşla ambulans, güvenlik, İSG ve itfaiye çağırma uygulaması. Konum paylaşımı ve sesli mesaj desteği içerir.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
